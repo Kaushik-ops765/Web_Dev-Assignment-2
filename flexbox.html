@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox Layout</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: white;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .header {
+            width: 100%;
+            background-color: #dceaff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .sidebar {
+            width: 22%;
+            background-color: #ffe1dd;
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        .content {
+            width: 75%;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .content1 {
+            background-color: #d9f0e3;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .content2 {
+            background-color: #ffefd5;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .footer {
+            width: 100%;
+            background-color: #eee0ff;
+            padding: 20px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            Header
+        </div>
+
+        <div class="sidebar">
+            Sidebar
+        </div>
+
+        <div class="content">
+
+            <div class="content1">
+                Content 1
+            </div>
+
+            <div class="content2">
+                Content 2
+            </div>
+
+        </div>
+
+        <div class="footer">
+            Footer
+        </div>
+
+    </div>
+
+</body>
+</html>
